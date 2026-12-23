@@ -2,16 +2,33 @@
 
 [Читать по-русски →](README.ru.md)
 
-This is my Skyrim setup: Skyrim SE 1.5.97, heavily modded (Requiem, RFAD_SE
-profile), running [CHIM](https://www.nexusmods.com/skyrimspecialedition/mods/126330)
-on DwemerDistro so NPCs talk with an LLM instead of vanilla dialogue trees.
-This repo is everything I built on top of it, in Russian, so I can talk to
-the game out loud and have a Narrator who can actually change the world, not
-just describe it.
+**Russian voice control for [CHIM](https://www.nexusmods.com/skyrimspecialedition/mods/126330),
+the LLM-driven NPC framework for Skyrim, and a Narrator that can change the
+game instead of only describing it.**
 
-It grew from "fix the speech recognition" into two separate things living in
-one repo. Both only make sense together with CHIM installed; neither is a
-general-purpose product.
+- **Hears Tamriel in Russian.** Speech recognition that knows in-game names,
+  including those of the NPCs standing next to you.
+- **Acts, then checks.** The Narrator runs console commands through an
+  allow-list and is told whether they worked.
+- **Remembers.** Courts, a treasury, rumours, gods and companions with
+  opinions, all driven by voice.
+
+> **Status:** paused since 10 October 2026. The last session in the actual
+> game was on 6 October; later changes have not been tried in-game. See
+> [docs/FROZEN.md](docs/FROZEN.md) (in Russian).
+
+## Who this is for
+
+- **CHIM players who speak Russian.** This is what it was built for.
+- **CHIM plugin authors.** `ext/` has working examples of command
+  validation, result feedback and undo.
+- **Anyone doing speech recognition with invented names.** The approach in
+  `server/remote_faster_whisper.py` and `lexicon/` (live hotwords plus a
+  dictionary taken from game files) is worth a look, though the code itself
+  expects CHIM and Skyrim.
+
+It started as my own setup (Skyrim SE 1.5.97 with Requiem, RFAD_SE profile),
+and that is the only one it has been tested on.
 
 ## Part 1: hearing Russian properly
 
@@ -40,7 +57,7 @@ Example, from real synthesized audio through the whole pipeline:
 ## Part 2: a Narrator that can actually do things
 
 CHIM's Narrator normally just talks. The `ext/` plugins here (loaded by
-CHIM without touching its own code) let it run real console commands
+CHIM as regular server plugins) let it run real console commands
 through the SKSE plugin, and — this is the part that matters — let it know
 whether they worked, instead of confidently describing a result it never
 checked.
@@ -98,6 +115,17 @@ What to say and what happens is listed in [docs/ROADMAP.md](docs/ROADMAP.md);
 `tools/test_court.php` checks it without touching the game.
 
 ## Installing
+
+You need:
+
+- Skyrim SE with CHIM running on DwemerDistro (the `DwemerAI4Skyrim3` WSL
+  distro) and its LocalWhisper component installed;
+- an NVIDIA GPU: the Russian speech configs run on CUDA;
+- several GB of disk space for the speech models.
+
+**Back up your CHIM setup first.** Besides adding plugins, the installer
+patches CHIM's core files, changes its database settings and adds cron jobs
+inside the distro.
 
 ```
 wsl -d DwemerAI4Skyrim3 -- bash /mnt/<drive>/path/to/this/repo/install.sh "/mnt/<drive>/path/to/Skyrim/Data"
