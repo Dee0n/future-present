@@ -13,8 +13,8 @@ game instead of only describing it.**
 - **Remembers.** Courts, a treasury, rumours, gods and companions with
   opinions, all driven by voice.
 
-> **Status:** paused since 10 October 2026. The last session in the actual
-> game was on 6 October; later changes have not been tried in-game. See
+> **Status:** active, currently on a short break. Changes made after
+> 6 October 2026 have not been tried in-game yet. Where things stand:
 > [docs/FROZEN.md](docs/FROZEN.md) (in Russian).
 
 ## Who this is for
