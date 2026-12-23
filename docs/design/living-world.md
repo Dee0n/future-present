@@ -1,6 +1,6 @@
 # Design 2026-10-10: the world lives while you are away, and dreams
 
-Status: design only, nothing built. Written on the day the project was frozen (`docs/FROZEN.md`); not yet
+Status: design only, nothing built. Written on the day the project went on a break (`docs/STATUS.md`); not yet
 attacked by a verifier. Read against `main` @ e170c3d; the live plugins equal the repo (`diff -rq` empty, [V]).
 
 Marks: **[V]** I ran the query or command on 2026-10-10. **[R]** I read the code, did not run it.

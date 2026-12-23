@@ -15,7 +15,7 @@ game instead of only describing it.**
 
 > **Status:** active, currently on a short break. Changes made after
 > 6 October 2026 have not been tried in-game yet. Where things stand:
-> [docs/FROZEN.md](docs/FROZEN.md) (in Russian).
+> [docs/STATUS.md](docs/STATUS.md) (in Russian).
 
 ## Who this is for
 

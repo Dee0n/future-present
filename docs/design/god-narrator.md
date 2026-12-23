@@ -8,7 +8,7 @@ Revision of 2026-10-10: a verifier attacked the design. Architecture B stands; t
 this text, and §13 maps each finding and each owner decision of that day to the sections that changed. Builders
 start with part 0, then part 1. In the repo since the first version: the guard's child rule for harm verbs
 (780852c), the scene switch (b2971e9), the enriched game index (652d329, 3b9923a; loaded into the live DB the same
-day, F27). The bridge is unchanged. The project was frozen on 2026-10-10 (`docs/FROZEN.md`); this file is the
+day, F27). The bridge is unchanged. The project went on a break on 2026-10-10 (`docs/STATUS.md`); this file is the
 state to resume from.
 
 Language rule for every part: text sent to a model is English; text the player hears or reads is Russian; regexes
@@ -1496,9 +1496,9 @@ Order: 0 → 1 → 2 → 3 → 5 → 6 → 8 → 9. Part 4 starts after 0 and 1.
 - Whether the eight rows marked "W?" in §2 hold: each needs one console line in the game (part 4 lists them).
 - The owner's decision on hidden checks (§7.1, part 9).
 - Whether `tools/test_ext.php` and `tools/test_court.php` stand at 107 passed / 2 old failures and ALL OK today: the
-  numbers are read from PLAN row P3-done and `docs/FROZEN.md`; the tests were not run for this revision.
+  numbers are read from PLAN row P3-done and `docs/STATUS.md`; the tests were not run for this revision.
 - The repo moved while this revision was written (commits e170c3d, 3b9923a, 2af6765, 7575439; the index reload;
-  `docs/FROZEN.md`). The line numbers cited in F19-F28 and §6-§9 were re-checked against HEAD 7575439; the counts
+  `docs/STATUS.md`). The line numbers cited in F19-F28 and §6-§9 were re-checked against HEAD 7575439; the counts
   marked [ran] were taken between 15:50 and 16:25 on 2026-10-10.
 - How the CHIM core decides to add a `core_npc_master` row (A19), and why 60 rows share a refid.
 - What `tes_gifts/functions.php:22` and `tes_estate/lib.php:146` can send for a child: their callers were not read
